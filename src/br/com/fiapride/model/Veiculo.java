@@ -41,7 +41,7 @@ public class Veiculo {
     /**
      * Define o nome do dono
      */
-    public void setIndividuo(String individuo) {
+    private void setIndividuo(String individuo) {
         this.individuo = individuo;
     }
 
@@ -55,7 +55,7 @@ public class Veiculo {
     /**
      * Define a placa do veículo
      */
-    public void setPlaca(String placa) {
+    private void setPlaca(String placa) {
         this.placa = placa;
     }
 
